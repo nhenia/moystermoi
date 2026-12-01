@@ -418,8 +418,8 @@ export default function OysterFinder() {
       <footer className="mf-foot">
         <p className="mf-foot-name">Clutched</p>
         <p className="mf-foot-links">
-          <a href="https://www.instagram.com/_nu_n9/" target="_blank" rel="noreferrer">
-            Instagram @_nu_n9
+          <a href="https://www.instagram.com/_nh_en/" target="_blank" rel="noreferrer">
+            Instagram @_nh_en
           </a>
           <a href="mailto:jenapoian@gmail.com">jenapoian@gmail.com</a>
           <a href={`${import.meta.env.BASE_URL}privacy.html`}>Privacy</a>
