@@ -124,28 +124,27 @@ test("cheap: every price you can get today, happy hour or menu, cheapest first",
   // Monday 10am: Basin's 75¢ Monday special (from 11:30) is today's cheapest oyster
   const mon = rank(enrich(venues, DEFAULT_ORIGIN, at(1, 10)), "cheap")
   assert.equal(mon[0].venue.id, "basin")
-  // Real (posted) prices, cheapest first; ~estimates follow them.
-  const priced = mon.filter((r) => r.price.kind !== "estimate" && r.price.perOyster != null && mon.indexOf(r) < mon.findIndex((x) => x.price.perOyster == null || x.price.kind === "estimate"))
+  // Posted prices, cheapest first; places without one follow them.
+  const priced = mon.filter((r) => r.price.perOyster != null && mon.indexOf(r) < mon.findIndex((x) => x.price.perOyster == null))
   for (let i = 1; i < priced.length; i++) assert.ok(priced[i - 1].price.perOyster! <= priced[i].price.perOyster!)
-  // Tuesday: Basin's special is days away, so it shows its regular menu price instead
+  // Tuesday: Basin's special is days away, so it shows its regular menu price: market price on its own menu
   const tue = enrich(venues, DEFAULT_ORIGIN, at(2, 15, 30)).find((r) => r.venue.id === "basin")!
-  assert.equal(tue.price.kind, "menu")
-  assert.equal(tue.price.text, "$18 a dozen")
+  assert.equal(tue.price.kind, "market")
+  assert.equal(tue.price.text, "Market price")
 })
 
-test("price tags: happy hour, menu, ~estimate", () => {
+test("price tags: happy hour, menu, market price", () => {
   const clock = at(2, 16, 10)
   const all = enrich(venues, DEFAULT_ORIGIN, clock)
   const by = (id: string) => all.find((r) => r.venue.id === id)!.price
   assert.deepEqual([by("desire").kind, by("desire").text], ["happy", "$1.50 each"])
-  // Acme lists raw at market price, so it gets the town's typical dozen, marked ~
-  assert.equal(by("acme").kind, "estimate")
-  assert.match(by("acme").text, /^~\$\d+ a dozen$/)
+  // Acme prints raw oysters at market price: that's what we show, never a guessed number
+  assert.deepEqual([by("acme").kind, by("acme").text], ["market", "Market price"])
   assert.deepEqual([by("pigeon-whale").kind, by("pigeon-whale").text], ["happy", "$2 each"])
   const wedMorning = enrich(venues, DEFAULT_ORIGIN, at(3, 9)).find((r) => r.venue.id === "bourbon-house")!.price
   assert.equal(wedMorning.kind, "happy") // Bourbon House happy hour is later today (2–5 pm)
   const sat = enrich(venues, DEFAULT_ORIGIN, at(6, 20)) // Saturday 8 pm, after happy hours
-  assert.match(sat.find((r) => r.venue.id === "bourbon-house")!.price.text, /^~\$\d+ a dozen$/)
+  assert.equal(sat.find((r) => r.venue.id === "bourbon-house")!.price.text, "Market price")
   assert.equal(sat.find((r) => r.venue.id === "desire")!.price.text, "$22 a dozen")
   assert.equal(sat.find((r) => r.venue.id === "luke")!.price.text, "from $2.75 each")
   for (const v of venues) assert.ok(v.menu?.url?.startsWith("http"), `${v.id} needs a menu link`)
@@ -321,40 +320,38 @@ test("hours-unknown places sit with closed ones: never in the top three, ranked 
   assert.equal(notOpenNow(openFar), false)
 })
 
-// ---- price estimates (~) and the freshness guarantee ----
-import { priceModel, priceTag, freshness } from "./logic.ts"
+// ---- real prices only (no estimates) and the freshness guarantee ----
+import { priceTag, freshness } from "./logic.ts"
 
-test("every place without a posted per-oyster price gets a ~estimate or a real dish price, never a bare 'See menu'", () => {
-  const venues = data.venues as Venue[]
-  const model = priceModel(venues)
-  assert.ok(model.rawDozen! > 15 && model.rawDozen! < 35, `typical raw dozen ${model.rawDozen}`)
-  for (const v of venues) {
-    const tag = priceTag(v, { state: "none" } as never, model)
-    assert.notEqual(tag.kind, "none", `${v.name} still says See menu`)
-    if (tag.kind === "estimate") assert.match(tag.text, /^~\$\d+ /, v.name)
-    if (tag.kind === "menu") assert.doesNotMatch(tag.text, /~/, `${v.name}: real prices never get ~`)
+test("no price is ever a guess: every tag is a posted price, market price, a posted dish or 'See menu'", () => {
+  for (const v of data.venues as Venue[]) {
+    const tag = priceTag(v, { state: "none" } as never)
+    assert.ok(["menu", "market", "dish", "none"].includes(tag.kind), `${v.name}: ${tag.kind}`)
+    assert.doesNotMatch(tag.text, /~|est\.|typical/i, `${v.name} shows an estimate`)
+    if (tag.kind === "menu") assert.equal(v.menu?.checkedFrom, "restaurant", `${v.name}: price not from its own menu`)
   }
 })
 
-test("a raw bar with no posted price is estimated at the town's typical dozen, marked ~ and est.", () => {
-  const venues = data.venues as Venue[]
-  const model = priceModel(venues)
-  const seaworthy = venues.find((v) => v.id === "seaworthy")!
-  const tag = priceTag(seaworthy, { state: "none" } as never, model)
-  assert.equal(tag.kind, "estimate")
-  assert.equal(tag.text, `~$${Math.round(model.rawDozen!)} a dozen`)
+test("every regular oyster price is from the restaurant's own menu, with the page and the date it was checked", () => {
+  for (const v of data.venues as Venue[]) {
+    const m = v.menu
+    const nums = [m?.raw?.each, m?.raw?.half, m?.raw?.dozen, m?.chargrilled?.half, m?.chargrilled?.dozen].filter((n) => n != null)
+    if (!nums.length) continue
+    assert.equal(m!.checkedFrom, "restaurant", `${v.name}: price from another site`)
+    assert.match(m!.checked ?? "", /^\d{4}-\d{2}-\d{2}$/, `${v.name}: no check date`)
+    assert.match(m!.url, /^https:\/\//, `${v.name}: no source page`)
+    for (const n of nums) assert.ok(n! > 0 && n! < 100, `${v.name}: odd price ${n}`)
+  }
 })
 
-test("in Cheapest, real posted prices rank ahead of ~estimates", () => {
-  const ranked = rankAll(enrich(data.venues as Venue[], DEFAULT_ORIGIN, nolaClock(new Date("2026-11-11T19:00:00Z"))), "cheap")
-  const kinds = ranked.map((r) => r.price.kind).filter((k) => k === "menu" || k === "happy" || k === "estimate")
-  const firstEstimate = kinds.indexOf("estimate")
-  const lastReal = Math.max(kinds.lastIndexOf("menu"), kinds.lastIndexOf("happy"))
-  // Only places open today are ordered strictly; check the real-before-estimate rule among them.
-  const openToday = ranked.filter((r) => !(r.open.state === "opens" && r.open.dayOffset > 0)).filter((r) => r.price.perOyster != null)
-  const seen = openToday.map((r) => (r.price.kind === "estimate" ? 1 : 0))
-  assert.deepEqual(seen, [...seen].sort(), "an estimate came before a real price")
-  assert.ok(firstEstimate >= 0 && lastReal >= 0)
+test("a raw bar that posts no price says 'See menu', not a town-average number", () => {
+  const seaworthy = (data.venues as Venue[]).find((v) => v.id === "seaworthy")!
+  assert.deepEqual(priceTag(seaworthy, { state: "none" } as never), { kind: "none", text: "See menu", perOyster: null })
+})
+
+test("a menu copied from another site never shows as a price", () => {
+  const v = { ...(data.venues as Venue[])[0], menu: { url: "https://x.test", raw: { dozen: 24 }, checkedFrom: "other site" as const } }
+  assert.equal(priceTag(v, { state: "none" } as never).kind, "none")
 })
 
 test("freshness: verified Thursday is fresh through Monday; a missed Monday check shows as late", () => {

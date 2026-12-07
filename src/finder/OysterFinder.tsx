@@ -567,7 +567,6 @@ function PriceTag({ r }: { r: Ranked }) {
     <span className={`mf-price mf-price-${p.kind}`}>
       {p.text}
       {p.kind === "happy" && <small> happy hour</small>}
-      {p.kind === "estimate" && <small> est.</small>}
     </span>
   )
 }
@@ -696,7 +695,9 @@ function Detail({ r, saved, onClose, onShare, onSave }: { r: Ranked; saved: bool
   const v = r.venue
   const hours = weekHours(v)
   const menuPrice = formatMenuPrice(v.menu)
+  const raw = v.menu?.raw
   const grill = v.menu?.chargrilled
+  const usd = (n: number) => (Number.isInteger(n) ? `$${n}` : `$${n.toFixed(2)}`)
   const closeRef = useRef<HTMLButtonElement>(null)
   useEffect(() => closeRef.current?.focus(), [])
   return (
@@ -741,15 +742,13 @@ function Detail({ r, saved, onClose, onShare, onSave }: { r: Ranked; saved: bool
         <div className="mf-sheet-box">
           <h3>Prices</h3>
           {v.price != null && v.start && <p>Happy hour: {v.deal}</p>}
-          {v.menu?.raw?.half != null || v.menu?.raw?.dozen != null ? (
+          {raw && (raw.each != null || raw.half != null || raw.dozen != null) && (
             <p>
-              Raw: {[v.menu.raw.half != null && `$${v.menu.raw.half} for 6`, v.menu.raw.dozen != null && `$${v.menu.raw.dozen} a dozen`].filter(Boolean).join(" · ")}
+              Raw: {[raw.each != null && `${usd(raw.each)} each`, raw.half != null && `${usd(raw.half)} for 6`, raw.dozen != null && `${usd(raw.dozen)} a dozen`].filter(Boolean).join(" · ")}
             </p>
-          ) : (
-            menuPrice && <p>Raw: {menuPrice}</p>
           )}
           {grill && (grill.half != null || grill.dozen != null) && (
-            <p>Chargrilled: {[grill.half != null && `$${grill.half} for 6`, grill.dozen != null && `$${grill.dozen} a dozen`].filter(Boolean).join(" · ")}</p>
+            <p>Chargrilled: {[grill.half != null && `${usd(grill.half)} for 6`, grill.dozen != null && `${usd(grill.dozen)} a dozen`].filter(Boolean).join(" · ")}</p>
           )}
           {v.menu?.market && <p>Market price (changes daily)</p>}
           {v.menu?.items && v.menu.items.length > 0 && (
@@ -767,12 +766,7 @@ function Detail({ r, saved, onClose, onShare, onSave }: { r: Ranked; saved: bool
               {v.menu.checkedFrom === "other site" ? " (from a menu site, not the restaurant's own)" : ""}
             </p>
           )}
-          {r.price.kind === "estimate" && (
-            <p className="mf-sheet-est">
-              About {r.price.text.replace("~", "")} (estimate, {r.price.basis}). Not posted online, so call to confirm.
-            </p>
-          )}
-          {!menuPrice && !v.menu?.market && !(v.price != null && v.start) && r.price.kind !== "estimate" && <p>Prices not posted online.</p>}
+          {!menuPrice && !v.menu?.market && !(v.price != null && v.start) && <p>Prices not posted online. Call to ask.</p>}
           {v.menu?.url && (
             <a className="mf-link" href={v.menu.url} target="_blank" rel="noreferrer">
               See menu ↗

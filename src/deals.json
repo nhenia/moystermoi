@@ -62,7 +62,7 @@
             "price": "$75 / $140"
           }
         ],
-        "checked": "2026-11-09",
+        "checked": "2026-12-06",
         "checkedFrom": "restaurant"
       },
       "phone": "(504) 522-0111",
@@ -150,7 +150,7 @@
             "price": "$12"
           }
         ],
-        "checked": "2026-11-09",
+        "checked": "2026-12-06",
         "checkedFrom": "restaurant"
       },
       "lore": "Lists raw oysters by farm.",
@@ -196,7 +196,9 @@
       "source": "https://es.acehotel.com/new-orleans/eat-drink/seaworthy/",
       "verified": "2026-12-06",
       "menu": {
-        "url": "https://es.acehotel.com/new-orleans/eat-drink/seaworthy/"
+        "url": "https://seaworthynola.com/menu/",
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant"
       },
       "lore": "Wild oysters from three U.S. coasts.",
       "website": "https://seaworthynola.com/",
@@ -252,7 +254,7 @@
           "half": 17,
           "dozen": 29
         },
-        "url": "https://neworleansroyal.sonesta.com/wp-content/uploads/2025/09/Desire-Lunch-Dinner-Menu-6.25.pdf",
+        "url": "https://sonesta.bynder.com/asset/7e478f75-dce0-4a15-b303-db6b3fe770a7/The-Royal-Sonesta-New-Orleans-Desire-Oyster-Bar-Restaurant-Lunch-and-Dinner-Menu.pdf",
         "items": [
           {
             "name": "Raw",
@@ -279,12 +281,13 @@
             "price": "$29"
           }
         ],
-        "checked": "2026-11-09",
+        "checked": "2026-12-06",
         "checkedFrom": "restaurant"
       },
       "website": "https://www.sonesta.com/royal-sonesta/la/new-orleans/royal-sonesta-new-orleans/desire-oyster-bar",
       "pages": [
-        "https://neworleansroyal.sonesta.com/wp-content/uploads/2025/09/Desire-Lunch-Dinner-Menu-6.25.pdf"
+        "https://neworleansroyal.sonesta.com/wp-content/uploads/2025/09/Desire-Lunch-Dinner-Menu-6.25.pdf",
+        "https://sonesta.bynder.com/asset/7e478f75-dce0-4a15-b303-db6b3fe770a7/The-Royal-Sonesta-New-Orleans-Desire-Oyster-Bar-Restaurant-Lunch-and-Dinner-Menu.pdf"
       ]
     },
     {
@@ -322,21 +325,44 @@
       "source": "https://www.opentable.com/r/otis-new-orleans",
       "verified": "2026-11-09",
       "menu": {
-        "url": "https://www.toasttab.com/local/order/otis-201-chartres-street",
+        "url": "https://otisseafood.com/french-quarter-restaurant-menu/",
         "items": [
           {
-            "name": "Fried oyster po-boy",
-            "price": "$24"
+            "name": "On the half shell",
+            "price": "$14 for 6 · $24 a dozen"
+          },
+          {
+            "name": "Char-grilled",
+            "price": "$18 · $28"
+          },
+          {
+            "name": "Oysters Rockefeller",
+            "price": "$19 · $29"
+          },
+          {
+            "name": "Oysters Creole",
+            "price": "$19 · $29"
           },
           {
             "name": "Fried oyster platter",
             "price": "$28"
           }
         ],
-        "checked": "2026-11-09",
-        "checkedFrom": "restaurant"
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "raw": {
+          "half": 14,
+          "dozen": 24
+        },
+        "chargrilled": {
+          "half": 18,
+          "dozen": 28
+        }
       },
-      "website": "https://otisseafood.com/"
+      "website": "https://otisseafood.com/",
+      "pages": [
+        "https://otisseafood.com/french-quarter-restaurant-menu/"
+      ]
     },
     {
       "id": "acme",
@@ -370,43 +396,42 @@
       "source": "https://acmeoyster.com/french-quarter-la/",
       "verified": "2026-11-09",
       "menu": {
-        "url": "https://places.singleplatform.com/acme-oyster-house-3/menu",
+        "url": "https://acmeoyster.com/french-quarter-2/",
         "market": true,
         "items": [
           {
-            "name": "Raw",
+            "name": "Raw (6 or 12)",
             "price": "Market price"
           },
           {
-            "name": "Chargrilled",
+            "name": "Chargrilled (6 or 12)",
             "price": "Market price"
           },
           {
             "name": "Oyster shooter",
-            "price": "$3.29"
+            "price": "$6"
           },
           {
-            "name": "Oyster remoulade",
-            "price": "$13.99"
-          },
-          {
-            "name": "Fried oyster po-boy",
-            "price": "$20.99"
-          },
-          {
-            "name": "Peace Maker po-boy: oysters & shrimp",
+            "name": "Fried oyster remoulade",
             "price": "$17.99"
           },
           {
-            "name": "Fried oyster platter",
+            "name": "Fried oyster po-boy",
             "price": "$25.99"
+          },
+          {
+            "name": "Fried oyster platter",
+            "price": "$27.99"
           }
         ],
-        "checked": "2026-11-09",
-        "checkedFrom": "other site"
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant"
       },
       "lore": "Home of the 15 Dozen Club.",
-      "website": "https://www.acmeoyster.com/"
+      "website": "https://www.acmeoyster.com/",
+      "pages": [
+        "https://acmeoyster.com/french-quarter-2/"
+      ]
     },
     {
       "id": "felix",
@@ -472,7 +497,7 @@
             "price": "$26"
           }
         ],
-        "checked": "2026-11-09",
+        "checked": "2026-12-06",
         "checkedFrom": "restaurant"
       },
       "phone": "(504) 522-4440",
@@ -517,7 +542,7 @@
       "lng": -90.11353,
       "geocoded": "census",
       "menu": {
-        "url": "https://felixs.com/?p=5013",
+        "url": "https://felixs.com/lakefront-menu/",
         "raw": {
           "half": 15,
           "dozen": 25
@@ -552,14 +577,15 @@
             "price": "$20 · $33"
           }
         ],
-        "checked": "2026-11-09",
+        "checked": "2026-12-06",
         "checkedFrom": "restaurant"
       },
       "phone": "(504) 304-4125",
       "website": "https://felixs.com/",
       "hhUnposted": "2–5 pm (days not posted) · raw $9 half dozen · chargrilled $15",
       "pages": [
-        "https://felixs.com/?p=5013"
+        "https://felixs.com/?p=5013",
+        "https://felixs.com/lakefront-menu/"
       ],
       "shells": {
         "via": "CRCL",
@@ -599,48 +625,51 @@
       "source": "https://frankiapp.com/business/mr-ed-s-oyster-bar-13064.md",
       "verified": "2026-11-09",
       "menu": {
-        "url": "https://cdn.eversite.com/media/9bee54a87dcb69064c363966fbfdb2b40658fa2e/32443/Royal+Menu+Apr+2024.pdf",
+        "url": "https://cdn.eversite.com/media/9bee54a87dcb69064c363966fbfdb2b40658fa2e/68609/5.+2026_11+BIENVILLE+MENU.pdf",
         "raw": {
-          "half": 17.95,
-          "dozen": 28.95
+          "half": 16.95,
+          "dozen": 24.95
         },
         "chargrilled": {
-          "half": 17.95,
-          "dozen": 28.95
+          "half": 18.95,
+          "dozen": 29.95
         },
         "items": [
           {
-            "name": "Raw",
-            "price": "$17.95 for 6 · $28.95 a dozen"
+            "name": "Iced raw",
+            "price": "$16.95 for 6 · $24.95 a dozen"
           },
           {
-            "name": "Charbroiled",
-            "price": "$17.95 · $28.95"
+            "name": "Charbroiled, garlic butter & Parmesan",
+            "price": "$18.95 · $29.95"
           },
           {
             "name": "Southwest, jalapeño",
-            "price": "$19.95 · $29.95"
+            "price": "$19.95 · $30.95"
           },
           {
             "name": "Bienville",
-            "price": "$19.95 · $29.95"
+            "price": "$19.95 · $31.95"
           },
           {
             "name": "Crawfish Rockefeller",
-            "price": "$19.95 · $29.95"
+            "price": "$19.95 · $31.95"
           },
           {
-            "name": "Spicy oyster shooter",
-            "price": "$8.95"
+            "name": "Half Bienville, half Rockefeller",
+            "price": "$19.95 · $31.95"
           }
         ],
-        "checked": "2026-11-09",
+        "checked": "2026-12-06",
         "checkedFrom": "restaurant"
       },
       "phone": "(504) 309-4848",
       "website": "https://mredsrestaurants.com/oyster-bar",
       "hhUnposted": "Discounted oysters",
-      "lore": "Crawfish-topped Oysters Rockefeller."
+      "lore": "Crawfish-topped Oysters Rockefeller.",
+      "pages": [
+        "https://cdn.eversite.com/media/9bee54a87dcb69064c363966fbfdb2b40658fa2e/68609/5.+2026_11+BIENVILLE+MENU.pdf"
+      ]
     },
     {
       "id": "mrb",
@@ -673,7 +702,9 @@
       "lng": -90.0608,
       "geocoded": "census",
       "menu": {
-        "url": "https://www.mrbnola.com/menu"
+        "url": "https://www.mrbnola.com/menu",
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant"
       },
       "website": "https://www.mrbnola.com/",
       "pages": [
@@ -758,13 +789,13 @@
       "menu": {
         "raw": {
           "half": 15,
-          "dozen": 26
+          "dozen": 25
         },
         "url": "https://redfishgrill.com/menus/happy-hour",
         "items": [
           {
             "name": "Gulf oysters, half shell",
-            "price": "$15 for 6 · $26 a dozen"
+            "price": "$15 for 6 · $25 a dozen"
           },
           {
             "name": "BBQ oysters (theirs, since late '90s)",
@@ -779,19 +810,11 @@
             "price": "$19"
           },
           {
-            "name": "BBQ oyster po-boy",
-            "price": "$22"
-          },
-          {
-            "name": "Happy hour 3–6: 6 Grand Isle Jewel raw",
-            "price": "$13"
-          },
-          {
-            "name": "Happy hour: 6 oysters + mini Moët",
+            "name": "Happy hour 3–6: 6 Grand Isle Jewel oysters + mini Moët",
             "price": "$25"
           }
         ],
-        "checked": "2026-11-09",
+        "checked": "2026-12-06",
         "checkedFrom": "restaurant"
       },
       "lore": "Created the BBQ oyster, late '90s.",
@@ -845,39 +868,24 @@
       "lng": -90.06364,
       "geocoded": "census",
       "menu": {
-        "url": "https://www.opentable.com/r/new-orleans-creole-cookery-new-orleans",
-        "raw": {
-          "half": 9,
-          "dozen": 13
-        },
-        "chargrilled": {
-          "half": 12,
-          "dozen": 18
-        },
+        "url": "https://neworleanscreolecookery.com/menu/",
         "items": [
           {
-            "name": "Raw",
-            "price": "$9 for 6 · $13 a dozen"
+            "name": "Oysters on the half shell",
+            "price": "Market price"
           },
           {
             "name": "Char-grilled",
-            "price": "$12 for 6 · $18 a dozen"
+            "price": "Market price"
           },
           {
-            "name": "Rockefeller, Bienville or Toulouse",
-            "price": "$18"
-          },
-          {
-            "name": "Trilogy: 2 of each",
-            "price": "$18"
-          },
-          {
-            "name": "Louisiana oyster plate",
-            "price": "$21"
+            "name": "Louisiana oyster plate (fried)",
+            "price": "Market price"
           }
         ],
-        "checked": "2026-11-09",
-        "checkedFrom": "other site"
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "market": true
       },
       "lore": "House-named Oysters Toulouse.",
       "website": "https://neworleanscreolecookery.com/",
@@ -885,7 +893,10 @@
         "via": "CRCL",
         "source": "https://crcl.org/osrp-restaurants",
         "checked": "2026-11-30"
-      }
+      },
+      "pages": [
+        "https://neworleanscreolecookery.com/menu/"
+      ]
     },
     {
       "id": "apothecary",
@@ -925,9 +936,28 @@
       "lng": -90.06476,
       "geocoded": "census",
       "menu": {
-        "url": "https://www.opentable.ie/r/apothecary-new-orleans"
+        "url": "https://vampireapothecary.com/new-orleans-french-quarter-vampire-apothecary-food-menu",
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "raw": {
+          "half": 14,
+          "dozen": 22
+        },
+        "items": [
+          {
+            "name": "Fresh Gulf oysters, absinthe mignonette",
+            "price": "$14 for 6 · $22 a dozen"
+          },
+          {
+            "name": "Baked oysters, herb garlic butter",
+            "price": "$20 for 6 · $28 for 12"
+          }
+        ]
       },
-      "website": "https://vampireapothecary.com/"
+      "website": "https://vampireapothecary.com/",
+      "pages": [
+        "https://vampireapothecary.com/new-orleans-french-quarter-vampire-apothecary-food-menu"
+      ]
     },
     {
       "id": "royal-house",
@@ -960,7 +990,27 @@
       "lng": -90.06658,
       "geocoded": "census",
       "menu": {
-        "url": "http://www.royalhouserestaurant.com/"
+        "url": "https://royalhouserestaurant.com/menu/lunch-dinner-menu",
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "raw": {
+          "half": 16,
+          "dozen": 28
+        },
+        "chargrilled": {
+          "half": 19,
+          "dozen": 32
+        },
+        "items": [
+          {
+            "name": "On the half shell",
+            "price": "$16 for 6 · $28 a dozen"
+          },
+          {
+            "name": "Chargrilled, Parmesan butter",
+            "price": "$19 · $32"
+          }
+        ]
       },
       "lore": "Raw oysters served on saltines.",
       "website": "https://royalhouserestaurant.com/",
@@ -999,47 +1049,19 @@
       "lng": -90.06714,
       "geocoded": "census",
       "menu": {
-        "url": "https://places.singleplatform.com/oceana-grill/menu",
-        "raw": {
-          "half": 16,
-          "dozen": 21
-        },
+        "url": "https://www.oceanagrill.com/",
         "chargrilled": {
           "half": 18,
           "dozen": 29
         },
         "items": [
           {
-            "name": "Raw",
-            "price": "$16 for 6 · $21 a dozen"
-          },
-          {
-            "name": "Original charbroiled",
-            "price": "$18 · $29"
-          },
-          {
-            "name": "Oceana's Famous: Cajun garlic-herb cream",
-            "price": "$18 · $29"
-          },
-          {
-            "name": "Rockefeller",
-            "price": "$18 · $29"
-          },
-          {
-            "name": "Big Chief's fried oyster Florentine pasta",
-            "price": "$26"
-          },
-          {
-            "name": "Fried oyster po-boy",
-            "price": "$23"
-          },
-          {
-            "name": "Fried oyster platter",
-            "price": "$28"
+            "name": "Chargrilled, Cajun garlic-herb cream",
+            "price": "$18 for 6 · $29 a dozen"
           }
         ],
-        "checked": "2026-11-09",
-        "checkedFrom": "other site"
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant"
       },
       "website": "https://www.oceanagrill.com/"
     },
@@ -1082,7 +1104,27 @@
           "half": 17.95,
           "dozen": 32.95
         },
-        "url": "https://www.dragosrestaurant.com/hilton-riverside-new-orleans-menu"
+        "url": "https://www.dragosrestaurant.com/hilton-riverside-new-orleans-menu",
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "items": [
+          {
+            "name": "Raw on the half shell (dine-in only)",
+            "price": "$15.95 for 6 · $24.95 a dozen"
+          },
+          {
+            "name": "Original charbroiled",
+            "price": "$17.95 · $32.95"
+          },
+          {
+            "name": "Salty Coast raw oysters",
+            "price": "$3 each"
+          },
+          {
+            "name": "Shuckee Duckee: fried duck, oysters, cream sauce",
+            "price": "$39.95"
+          }
+        ]
       },
       "lore": "Invented charbroiled oysters, 1993.",
       "website": "https://www.dragosrestaurant.com/",
@@ -1125,7 +1167,15 @@
       "source": "https://www.opentable.com.au/r/chemin-a-la-mer-new-orleans",
       "verified": "2026-11-09",
       "menu": {
-        "url": "https://www.opentable.com.au/r/chemin-a-la-mer-new-orleans"
+        "url": "https://www.cheminalamer.com/menus/",
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "items": [
+          {
+            "name": "½ dozen oysters, sugar cane mignonette",
+            "price": "Not listed"
+          }
+        ]
       },
       "website": "https://www.cheminalamer.com/"
     },
@@ -1138,9 +1188,9 @@
         "raw",
         "chargrilled"
       ],
-      "price": 7,
+      "price": 9,
       "unit": "half-dozen",
-      "deal": "$7 raw half dozen",
+      "deal": "$9 raw half dozen",
       "days": [
         0,
         1,
@@ -1161,16 +1211,44 @@
         "11:00-22:00",
         "11:00-22:00"
       ],
-      "note": "Chargrilled $13 half dozen.",
-      "source": "https://www.whereyat.com/oyster-happy-hours-new-orleans",
+      "note": "Chargrilled Intercontinental $15 half dozen.",
+      "source": "https://trenasse.com/food-menu",
       "verified": "2026-12-06",
       "lat": 29.95016,
       "lng": -90.07028,
       "geocoded": "census",
       "menu": {
-        "url": "https://opentable.com/r/trenasse-new-orleans"
+        "url": "https://trenasse.com/food-menu",
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "market": true,
+        "items": [
+          {
+            "name": "Half shell, locally sourced",
+            "price": "Market price"
+          },
+          {
+            "name": "Intercontinental (6), chargrilled, lunch",
+            "price": "$19"
+          },
+          {
+            "name": "Bienville (6)",
+            "price": "$22"
+          },
+          {
+            "name": "Happy hour 3–6: half shell (6)",
+            "price": "$9"
+          },
+          {
+            "name": "Happy hour 3–6: Intercontinental (6)",
+            "price": "$15"
+          }
+        ]
       },
-      "website": "https://trenasse.com/"
+      "website": "https://trenasse.com/",
+      "pages": [
+        "https://trenasse.com/food-menu"
+      ]
     },
     {
       "id": "peche",
@@ -1251,26 +1329,44 @@
       "source": "https://sidecarnola.com/new-orleans-sidecar-patio-and-oyster-bar-happy-hours-specials",
       "verified": "2026-12-06",
       "menu": {
-        "url": "https://usmenuguide.com/places/united-states/louisiana/new-orleans/sidecar-nola-patio-oyster-bar-new-orleans/",
+        "url": "https://sidecarnola.com/new-orleans-warehouse-district-sidecar-patio-and-oyster-bar-oysters-menu",
         "items": [
           {
-            "name": "Charbroiled Gulf (6)",
-            "price": "$18"
+            "name": "Gulf Coast raw",
+            "price": "$3.25 each"
           },
           {
-            "name": "Raw: East, Gulf & West Coast (changes daily)",
-            "price": "Not listed"
+            "name": "East Coast raw",
+            "price": "$4.25 each"
+          },
+          {
+            "name": "West Coast raw",
+            "price": "$4.75 each"
+          },
+          {
+            "name": "Shucker's Selection: 6 cultivated + 6 wild Louisiana",
+            "price": "$35"
+          },
+          {
+            "name": "All Gulf Coast dozen",
+            "price": "$34"
           }
         ],
-        "checked": "2026-11-09",
-        "checkedFrom": "other site"
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "raw": {
+          "each": 3.25
+        }
       },
       "website": "https://sidecarnola.com/",
       "shells": {
         "via": "CRCL",
         "source": "https://crcl.org/osrp-restaurants",
         "checked": "2026-11-30"
-      }
+      },
+      "pages": [
+        "https://sidecarnola.com/new-orleans-warehouse-district-sidecar-patio-and-oyster-bar-oysters-menu"
+      ]
     },
     {
       "id": "marias",
@@ -1314,16 +1410,28 @@
         "url": "https://www.mariasoysterbar.com/menus",
         "items": [
           {
-            "name": "Wild Gulf oysters",
-            "price": "$13 for 6 / $25 for 12"
+            "name": "Wild Gulf oysters (Area 3)",
+            "price": "$13 / $25"
           },
           {
             "name": "Barataria Beauties, Murder Points, Brightsides",
             "price": "$3 each"
+          },
+          {
+            "name": "Chili butter roasted oysters",
+            "price": "$24"
+          },
+          {
+            "name": "Fried oyster banh mi",
+            "price": "$24"
           }
         ],
-        "checked": "2026-11-17",
-        "checkedFrom": "restaurant"
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "raw": {
+          "half": 13,
+          "dozen": 25
+        }
       },
       "phone": "(504) 350-4075",
       "website": "https://www.mariasoysterbar.com/",
@@ -1367,38 +1475,30 @@
       "source": "https://www.basinneworleans.com/location",
       "verified": "2026-11-17",
       "menu": {
-        "raw": {
-          "half": 10,
-          "dozen": 18
-        },
-        "chargrilled": {
-          "half": 14,
-          "dozen": 26
-        },
-        "url": "https://places.singleplatform.com/basin-seafood-and-spirits/menu",
+        "url": "https://www.basinneworleans.com/copy-of-menu",
         "items": [
           {
-            "name": "Raw",
-            "price": "$10 for 6 · $18 a dozen"
+            "name": "Raw (6 or 12)",
+            "price": "Market price"
           },
           {
-            "name": "Charbroiled, Parmesan-pecorino butter",
-            "price": "$14 · $26"
+            "name": "Charbroiled, Parmesan-pecorino butter (6)",
+            "price": "Market price"
           },
           {
-            "name": "Oyster Caesar, cornmeal-crusted",
-            "price": "$14"
-          },
-          {
-            "name": "Mondays: raw oysters with any item",
+            "name": "Mondays: raw oysters with any menu item",
             "price": "75¢ each"
           }
         ],
-        "checked": "2026-11-09",
-        "checkedFrom": "other site"
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "market": true
       },
       "website": "https://basinneworleans.com/",
-      "hoursSource": "https://www.basinneworleans.com/location"
+      "hoursSource": "https://www.basinneworleans.com/location",
+      "pages": [
+        "https://www.basinneworleans.com/copy-of-menu"
+      ]
     },
     {
       "id": "boil",
@@ -1436,10 +1536,6 @@
       "lng": -90.08815,
       "geocoded": "census",
       "menu": {
-        "raw": {
-          "half": 8,
-          "dozen": 15
-        },
         "url": "https://order.toasttab.com/online/boil-seafood-house",
         "chargrilled": {
           "half": 14,
@@ -1455,10 +1551,13 @@
             "price": "$16.95"
           }
         ],
-        "checked": "2026-11-09",
+        "checked": "2026-12-06",
         "checkedFrom": "restaurant"
       },
-      "website": "https://www.boilseafoodhouse.com/"
+      "website": "https://www.boilseafoodhouse.com/",
+      "pages": [
+        "https://order.toasttab.com/online/boil-seafood-house"
+      ]
     },
     {
       "id": "casamento",
@@ -1545,7 +1644,31 @@
       "source": "https://superiorseafoodnola.com/about/",
       "verified": "2026-11-17",
       "menu": {
-        "url": "https://superiorseafoodnola.com/"
+        "url": "https://superiorseafoodnola.com/dinner/",
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "raw": {
+          "half": 15,
+          "dozen": 26
+        },
+        "chargrilled": {
+          "half": 18,
+          "dozen": 32
+        },
+        "items": [
+          {
+            "name": "Raw Gulf oysters",
+            "price": "$15 for 6 · $26 a dozen"
+          },
+          {
+            "name": "Char-grilled",
+            "price": "$18 · $32"
+          },
+          {
+            "name": "Oysters Superior: Bienville, Rockefeller & char-grilled",
+            "price": "$21"
+          }
+        ]
       },
       "phone": "(504) 293-3474",
       "website": "https://superiorseafoodnola.com/",
@@ -1635,7 +1758,7 @@
             "price": "$21"
           }
         ],
-        "checked": "2026-11-09",
+        "checked": "2026-12-06",
         "checkedFrom": "restaurant"
       },
       "lore": "Oyster bar open since 1913.",
@@ -1646,7 +1769,8 @@
         "checked": "2026-11-30"
       },
       "pages": [
-        "https://www.pascalsmanale.com/happenings"
+        "https://www.pascalsmanale.com/happenings",
+        "https://www.toasttab.com/local/order/pascal-s-manale-1838-napoleon-ave"
       ]
     },
     {
@@ -1688,15 +1812,36 @@
       "verified": "2026-12-06",
       "menu": {
         "raw": {
-          "dozen": 24
+          "each": 3.25
         },
-        "url": "https://www.opentable.es/r/pigeon-and-whale-new-orleans"
+        "url": "https://www.pigeonandwhalenola.com/new-orleans-uptown-pigeon-and-whale-oysters",
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "items": [
+          {
+            "name": "Raw oysters by the piece (18 farms, changes often)",
+            "price": "$3.25–$4.50 each"
+          },
+          {
+            "name": "Shucker's Choice",
+            "price": "$38"
+          },
+          {
+            "name": "Happy hour 4–6: Shucker's Dozen (6 kinds × 2)",
+            "price": "$24"
+          },
+          {
+            "name": "Happy hour 4–6: Sh!t in the Shell, ceviche-topped",
+            "price": "$2 each"
+          }
+        ]
       },
       "lore": "Oysters topped with ceviche.",
       "website": "https://www.pigeonandwhalenola.com/",
       "pages": [
         "https://www.pigeonandwhalenola.com/new-orleans-uptown-pigeon-and-whale-happy-hour-menu",
-        "https://www.pigeonandwhalenola.com/new-orleans-uptown-pigeon-and-whale-food-menu"
+        "https://www.pigeonandwhalenola.com/new-orleans-uptown-pigeon-and-whale-food-menu",
+        "https://www.pigeonandwhalenola.com/new-orleans-uptown-pigeon-and-whale-oysters"
       ],
       "shells": {
         "via": "CRCL",
@@ -1736,34 +1881,50 @@
       "source": "https://www.cooterbrowns.com/",
       "verified": "2026-12-06",
       "menu": {
-        "url": "https://www.toasttab.com/local/order/cooterbrowns/r-ed63f8f9-13ab-47bd-9108-48de193fb00b/item-small-house-salad_69f39eee-0184-4e12-b70e-fa26ba4b7fbc",
+        "url": "https://www.cooterbrowns.com/s/Oyster-Bar-Menu.pdf",
         "items": [
+          {
+            "name": "Classics, St. Bernard LA (sample raw bar menu)",
+            "price": "$2.25 each · $13.50 for 6 · $26 a dozen"
+          },
+          {
+            "name": "Murder Points",
+            "price": "$3 · $18 · $35"
+          },
+          {
+            "name": "Bright Sides",
+            "price": "$3.50 · $21 · $40"
+          },
+          {
+            "name": "Shucker's Sampler (12)",
+            "price": "$32"
+          },
           {
             "name": "Oyster po-boy",
             "price": "$29.75"
-          },
-          {
-            "name": "Radiator po-boy: oysters, shrimp, cheese",
-            "price": "$25"
-          },
-          {
-            "name": "Oyster on a bun",
-            "price": "$16.25"
           },
           {
             "name": "Oyster basket",
             "price": "$32"
           }
         ],
-        "checked": "2026-11-09",
-        "checkedFrom": "restaurant"
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "raw": {
+          "each": 2.25,
+          "half": 13.5,
+          "dozen": 26
+        }
       },
       "website": "https://www.cooterbrowns.com/",
       "shells": {
         "via": "CRCL",
         "source": "https://crcl.org/osrp-restaurants",
         "checked": "2026-11-30"
-      }
+      },
+      "pages": [
+        "https://www.cooterbrowns.com/s/Oyster-Bar-Menu.pdf"
+      ]
     },
     {
       "id": "salted-pearl",
@@ -1904,11 +2065,7 @@
         "url": "https://order.toasttab.com/online/monday-restaurant-bar-4327-bienville-ave",
         "items": [
           {
-            "name": "5 fried oysters",
-            "price": "$8"
-          },
-          {
-            "name": "Seafood platter with oysters",
+            "name": "Dozen chargrilled",
             "price": "$30"
           },
           {
@@ -1916,10 +2073,16 @@
             "price": "$2 oysters"
           }
         ],
-        "checked": "2026-11-09",
-        "checkedFrom": "restaurant"
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "chargrilled": {
+          "dozen": 30
+        }
       },
-      "website": "https://mondaynola.com/"
+      "website": "https://mondaynola.com/",
+      "pages": [
+        "https://order.toasttab.com/online/monday-restaurant-bar-4327-bienville-ave"
+      ]
     },
     {
       "id": "neyows",
@@ -1951,7 +2114,20 @@
       "lng": -90.09173,
       "geocoded": "census",
       "menu": {
-        "url": "https://www.eatokra.com/businesses/neyow-s-creole-cafe"
+        "url": "https://www.neworleans.neyows.com/new-orleans-neyow-s-creole-cafe-new-orleans-food-menu",
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "market": true,
+        "items": [
+          {
+            "name": "Raw oysters",
+            "price": "Market price"
+          },
+          {
+            "name": "Char-grilled oysters",
+            "price": "Market price"
+          }
+        ]
       },
       "lore": "Sells about 40,000 oysters weekly.",
       "website": "http://www.neworleans.neyows.com/",
@@ -1959,7 +2135,10 @@
         "via": "CRCL",
         "source": "https://crcl.org/osrp-restaurants",
         "checked": "2026-11-30"
-      }
+      },
+      "pages": [
+        "https://www.neworleans.neyows.com/new-orleans-neyow-s-creole-cafe-new-orleans-food-menu"
+      ]
     },
     {
       "id": "blue-crab",
@@ -1992,11 +2171,40 @@
       "source": "https://autoreserve.com/en/restaurants/ZP93Rdqmh22fmqNVuLS3",
       "verified": "2026-11-08",
       "menu": {
-        "url": "http://www.thebluecrabnola.com/"
+        "url": "https://www.thebluecrabnola.com/new-orleans-the-blue-crab-restaurant-and-oyster-bar-food-menu",
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "market": true,
+        "items": [
+          {
+            "name": "Half shell (6 or 12)",
+            "price": "Market price"
+          },
+          {
+            "name": "Chargrilled",
+            "price": "Market price"
+          },
+          {
+            "name": "Oyster shooter",
+            "price": "$6 each · 3 for $9"
+          },
+          {
+            "name": "Happy hour: raw",
+            "price": "$1.25 each"
+          },
+          {
+            "name": "Happy hour: chargrilled",
+            "price": "$1.75 each"
+          },
+          {
+            "name": "Fried oyster platter",
+            "price": "$28.50"
+          }
+        ]
       },
       "phone": "(504) 284-2898",
       "website": "https://www.thebluecrabnola.com/",
-      "hhUnposted": "$1 raw · $1.50 chargrilled",
+      "hhUnposted": "$1.25 raw · $1.75 chargrilled",
       "pages": [
         "https://www.thebluecrabnola.com/new-orleans-the-blue-crab-restaurant-and-oyster-bar-food-menu"
       ]
@@ -2039,14 +2247,26 @@
       "verified": "2026-12-06",
       "menu": {
         "market": true,
-        "url": "https://revolutionnola.com/happy-hour-menu",
+        "url": "https://revolutionnola.com/menus/",
         "items": [
           {
-            "name": "Happy hour 4–6: market oysters, half shell",
+            "name": "Raw Bayou Rosa (Lafourche Parish)",
+            "price": "Market price"
+          },
+          {
+            "name": "Cajun fried",
+            "price": "$22"
+          },
+          {
+            "name": "Fire roasted, crab & BBQ butter",
+            "price": "$27"
+          },
+          {
+            "name": "Happy hour 4–6 (bar): market oysters, half shell",
             "price": "$14"
           }
         ],
-        "checked": "2026-11-09",
+        "checked": "2026-12-06",
         "checkedFrom": "restaurant"
       },
       "website": "https://revolutionnola.com/",
@@ -2086,7 +2306,27 @@
       "source": "https://antoines.com/about",
       "verified": "2026-11-09",
       "menu": {
-        "url": "https://antoines.com/about"
+        "url": "https://antoines.com/menus/dinner-menu/",
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "items": [
+          {
+            "name": "Oysters Rockefeller (invented here)",
+            "price": "$20"
+          },
+          {
+            "name": "Charbroiled oysters",
+            "price": "$20"
+          },
+          {
+            "name": "Oysters Bay Ronquille",
+            "price": "$20"
+          },
+          {
+            "name": "Oysters 2-2-2",
+            "price": "$20"
+          }
+        ]
       },
       "phone": "(504) 581-4422",
       "website": "https://antoines.com/",
@@ -2143,7 +2383,7 @@
             "price": "$18"
           }
         ],
-        "checked": "2026-11-09",
+        "checked": "2026-12-06",
         "checkedFrom": "restaurant"
       },
       "phone": "(504) 523-5433",
@@ -2183,14 +2423,37 @@
       "source": "https://foodle.pro/restaurants/new-orleans/holywater",
       "verified": "2026-11-09",
       "menu": {
-        "url": "https://foodle.pro/restaurants/new-orleans/holywater"
+        "url": "https://crew.fun/s/OYSTER-BAR-12726-2-2.pdf",
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "items": [
+          {
+            "name": "Bright Side (Grand Isle, LA)",
+            "price": "$21 | $38"
+          },
+          {
+            "name": "Murder Points (AL)",
+            "price": "$22 | $41"
+          },
+          {
+            "name": "Sailor Baby (NY)",
+            "price": "$24 | $45"
+          },
+          {
+            "name": "Wildcard (West Coast)",
+            "price": "$25 | $48"
+          }
+        ]
       },
       "phone": "(504) 290-8790",
       "website": "https://crew.fun/holywater-nola",
       "lat": 29.9551,
       "lng": -90.06609,
       "geocoded": "census",
-      "lore": "Serves its own Sailor Baby oysters."
+      "lore": "Serves its own Sailor Baby oysters.",
+      "pages": [
+        "https://crew.fun/s/OYSTER-BAR-12726-2-2.pdf"
+      ]
     },
     {
       "id": "galliers",
@@ -2248,7 +2511,7 @@
             "price": "$34"
           }
         ],
-        "checked": "2026-11-09",
+        "checked": "2026-12-06",
         "checkedFrom": "restaurant"
       },
       "phone": "(504) 267-5672",
@@ -2515,7 +2778,7 @@
       "verified": "2026-11-09",
       "menu": {
         "url": "https://www.galatoires.com/menus/dining-room",
-        "checked": "2026-11-09",
+        "checked": "2026-12-06",
         "checkedFrom": "restaurant",
         "items": [
           {
@@ -2565,7 +2828,7 @@
       "verified": "2026-11-09",
       "menu": {
         "url": "https://order.toasttab.com/online/coterie-restaurant-oyster-bar-135-decatur-st",
-        "checked": "2026-11-09",
+        "checked": "2026-12-06",
         "checkedFrom": "restaurant",
         "items": [
           {
@@ -2639,8 +2902,12 @@
         "url": "https://seawitch-nola.com/food-menu",
         "items": [
           {
-            "name": "Local raw oysters",
-            "price": "$16 for 6 / $26 for 12"
+            "name": "Classic lemon garlic chargrilled",
+            "price": "$18 for 6 · $30 a dozen"
+          },
+          {
+            "name": "Local raw",
+            "price": "Two prices on the menu, call to confirm"
           },
           {
             "name": "Sip & Shuck: a dozen with a bottle of sparkling",
@@ -2651,8 +2918,12 @@
             "price": "$85"
           }
         ],
-        "checked": "2026-11-17",
-        "checkedFrom": "restaurant"
+        "checked": "2026-12-06",
+        "checkedFrom": "restaurant",
+        "chargrilled": {
+          "half": 18,
+          "dozen": 30
+        }
       },
       "phone": "(504) 264-7600",
       "website": "https://seawitch-nola.com/",
