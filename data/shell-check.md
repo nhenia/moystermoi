@@ -1,4 +1,4 @@
-# Shell-giving check: 2026-11-30
+# Shell-giving check: 2026-12-07
 
 Do these restaurants give their oyster shells back to the coast, or work with the charities that do? (No AI.)
 
@@ -46,7 +46,6 @@ Read these by hand. The app doesn't change from them.
 - Otis: https://otisseafood.com/: page.goto: net::ERR_EMPTY_RESPONSE at https://otisseafood.com/
 - Acme Oyster House: https://www.acmeoyster.com/: page.goto: net::ERR_EMPTY_RESPONSE at https://www.acmeoyster.com/
 - Casamento's: https://casamentosrestaurant.com/: page.goto: net::ERR_EMPTY_RESPONSE at https://casamentosrestaurant.com/; https://casamentosrestaurant.com/menu/: page.goto: net::ERR_EMPTY_RESPONSE at https://casamentosrestaurant.com/menu/
-- Porgy's Seafood Market: https://porgysseafood.com/: the site showed a bot check (not bypassed)
 - Coterie Restaurant & Oyster Bar: https://coterienola.com/: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://coterienola.com/
 - Poseidon Oyster & Sushi Bar: no own website on file
 - New Orleans Marriott lobby bar: https://www.marriott.com/en-us/hotels/msyla-new-orleans-marriott/overview/: the site showed a bot check (not bypassed)
