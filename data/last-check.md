@@ -1,8 +1,8 @@
-# Daily restaurant check: 2026-12-11
+# Daily restaurant check: 2026-12-12
 
 Read each restaurant's own website (no AI). 49 restaurants: 42 sites read, 7 couldn't be read.
 
-**Prices:** every price and happy-hour time we show is still printed word for word at 18 places. The site now says "Verified 2026-12-11".
+**Prices:** every price and happy-hour time we show is still printed word for word at 18 places. The site now says "Verified 2026-12-12".
 
 **Hours:** opening and closing times all found on the page at 37 places.
 
@@ -14,27 +14,23 @@ Check these and update src/deals.json:
 - **Mr. Ed's Oyster Bar**: raw half dozen, raw dozen, chargrilled half dozen, chargrilled dozen
 - **New Orleans Creole Cookery**: raw half dozen, chargrilled dozen
 - **Red Fish Grill**: raw dozen
-- **Boil Seafood House**: happy hour price, happy hour times, raw half dozen, chargrilled half dozen, chargrilled dozen
-- **Superior Seafood & Oyster Bar**: happy hour price
 - **Basin Seafood & Spirits**: happy hour price, raw half dozen, raw dozen, chargrilled half dozen, chargrilled dozen
+- **Superior Seafood & Oyster Bar**: happy hour price
+- **Boil Seafood House**: happy hour price, happy hour times, raw half dozen, chargrilled half dozen, chargrilled dozen
 - **The Salted Pearl (St. Roch Market)**: happy hour price, happy hour times
 - **Monday Restaurant & Bar**: happy hour price
 
 ## Pages that changed since the last check
 
-- **Felix's Restaurant & Oyster Bar**: [page](https://felixs.com/)
+- **Seaworthy**: [page](https://seaworthynola.com/)
 - **Felix's Lakefront**: [page](https://felixs.com/)
 - **Desire Oyster Bar**: [page](https://www.sonesta.com/hotels/la3949-royal-sonesta-new-orleans/dining/desire-oyster-bar)
 - **Red Fish Grill**: [page](https://www.redfishgrill.com/)
-- **Oceana Grill**: [page](https://www.oceanagrill.com/)
 - **Drago's**: [page](https://www.dragosrestaurant.com/hilton-riverside-new-orleans-menu)
 - **Trenasse**: [page](https://trenasse.com/)
-- **Chemin à la Mer**: [page](https://www.cheminalamer.com/)
-- **Pêche**: [page](https://www.pecherestaurant.com/)
 - **Sidecar Patio & Oyster Bar**: [page](https://sidecarnola.com/)
 - **Neyow's Creole Cafe**: [page](https://www.neworleans.neyows.com/)
 - **Holywater**: [page](https://crew.fun/holywater-nola)
-- **Le Bon Temps Roulé**: [page](https://lbtrnola.com/)
 - **Mosquito Supper Club**: [page](https://mosquitosupperclub.squarespace.com/)
 - **Seawitch Restaurant & Oyster Bar**: [page](https://seawitch-nola.com/)
 
