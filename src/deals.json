@@ -2755,10 +2755,9 @@
     }
   ],
   "checks": {
-    "ranAt": "2026-12-12",
+    "ranAt": "2026-12-13",
     "brokenLinks": [
       "seaworthy",
-      "mr-eds",
       "fives",
       "dragos",
       "peche",
