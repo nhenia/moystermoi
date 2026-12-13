@@ -10,8 +10,8 @@ Read each restaurant's own website (no AI). 49 restaurants: 42 sites read, 7 cou
 
 Check these and update src/deals.json:
 
-- **Desire Oyster Bar**: happy hour price
 - **Mr. Ed's Oyster Bar**: raw half dozen, raw dozen, chargrilled half dozen, chargrilled dozen
+- **Desire Oyster Bar**: happy hour price
 - **New Orleans Creole Cookery**: raw half dozen, chargrilled dozen
 - **Red Fish Grill**: raw dozen
 - **Basin Seafood & Spirits**: happy hour price, raw half dozen, raw dozen, chargrilled half dozen, chargrilled dozen
@@ -23,16 +23,15 @@ Check these and update src/deals.json:
 ## Pages that changed since the last check
 
 - **Seaworthy**: [page](https://seaworthynola.com/)
-- **Felix's Lakefront**: [page](https://felixs.com/)
 - **Desire Oyster Bar**: [page](https://www.sonesta.com/hotels/la3949-royal-sonesta-new-orleans/dining/desire-oyster-bar)
 - **Red Fish Grill**: [page](https://www.redfishgrill.com/)
+- **Oceana Grill**: [page](https://www.oceanagrill.com/)
 - **Drago's**: [page](https://www.dragosrestaurant.com/hilton-riverside-new-orleans-menu)
 - **Trenasse**: [page](https://trenasse.com/)
-- **Sidecar Patio & Oyster Bar**: [page](https://sidecarnola.com/)
 - **Neyow's Creole Cafe**: [page](https://www.neworleans.neyows.com/)
 - **Holywater**: [page](https://crew.fun/holywater-nola)
 - **Mosquito Supper Club**: [page](https://mosquitosupperclub.squarespace.com/)
-- **Seawitch Restaurant & Oyster Bar**: [page](https://seawitch-nola.com/)
+- **Le Bon Temps Roulé**: [page](https://lbtrnola.com/)
 
 ## Couldn't read (data left as it was)
 
