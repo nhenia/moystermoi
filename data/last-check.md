@@ -1,8 +1,8 @@
-# Daily restaurant check: 2026-12-16
+# Daily restaurant check: 2026-12-17
 
 Read each restaurant's own website (no AI). 49 restaurants: 41 sites read, 8 couldn't be read.
 
-**Prices:** every price and happy-hour time we show is still printed word for word at 18 places. The site now says "Verified 2026-12-16".
+**Prices:** every price and happy-hour time we show is still printed word for word at 18 places. The site now says "Verified 2026-12-17".
 
 **Hours:** opening and closing times all found on the page at 36 places.
 
@@ -14,32 +14,24 @@ Check these and update src/deals.json:
 - **Mr. Ed's Oyster Bar**: raw half dozen, raw dozen, chargrilled half dozen, chargrilled dozen
 - **New Orleans Creole Cookery**: raw half dozen, chargrilled dozen
 - **Red Fish Grill**: raw dozen
-- **Superior Seafood & Oyster Bar**: happy hour price
 - **Boil Seafood House**: happy hour price, happy hour times, raw half dozen, chargrilled half dozen, chargrilled dozen
+- **Superior Seafood & Oyster Bar**: happy hour price
 - **Monday Restaurant & Bar**: happy hour price
 - **The Salted Pearl (St. Roch Market)**: happy hour price, happy hour times
 
 ## Pages that changed since the last check
 
 - **Seaworthy**: [page](https://seaworthynola.com/)
-- **Bourbon House**: [page](https://www.bourbonhouse.com/)
 - **Desire Oyster Bar**: [page](https://www.sonesta.com/hotels/la3949-royal-sonesta-new-orleans/dining/desire-oyster-bar)
 - **Felix's Lakefront**: [page](https://felixs.com/)
-- **New Orleans Creole Cookery**: [page](https://neworleanscreolecookery.com/)
 - **Red Fish Grill**: [page](https://www.redfishgrill.com/)
-- **Oceana Grill**: [page](https://www.oceanagrill.com/)
-- **Drago's**: [page](https://www.dragosrestaurant.com/)
-- **Sidecar Patio & Oyster Bar**: [page](https://sidecarnola.com/)
+- **Drago's**: [page](https://www.dragosrestaurant.com/hilton-riverside-new-orleans-menu)
 - **Maria's Oyster & Wine Bar**: [page](https://www.mariasoysterbar.com/)
 - **Neyow's Creole Cafe**: [page](https://www.neworleans.neyows.com/)
-- **The Blue Crab**: [page](https://www.thebluecrabnola.com/)
-- **Antoine's**: [page](https://antoines.com/)
 - **Holywater**: [page](https://crew.fun/holywater-nola)
-- **Arnaud's**: [page](https://www.arnaudsrestaurant.com/)
-- **Mosquito Supper Club**: [page](https://mosquitosupperclub.squarespace.com/)
 - **Le Bon Temps Roulé**: [page](https://lbtrnola.com/)
-- **Deanie's Seafood**: [page](https://deanies.com/)
-- **Saffron NOLA**: [page](https://www.saffronnola.com/)
+- **Mosquito Supper Club**: [page](https://mosquitosupperclub.squarespace.com/)
+- **Seawitch Restaurant & Oyster Bar**: [page](https://seawitch-nola.com/)
 
 ## Couldn't read (data left as it was)
 
