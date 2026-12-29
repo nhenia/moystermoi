@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15",
+  "checked": "2026-12-28",
   "listRead": true,
   "status": {
     "bourbon-house": "partner",
@@ -53,6 +53,12 @@
     "marriott-canal": "no"
   },
   "mentions": {
+    "seaworthy": [
+      {
+        "url": "https://seaworthynola.com/contact/",
+        "words": "…You know? At Seaworthy, our oyster shells don’t end up in the trash. We partner with the Coalition to Restore Coastal Louisiana (CRCL) through its Oyster Shell Recycling Program, which collects shells from participati…"
+      }
+    ],
     "bourbon-house": [
       {
         "url": "https://www.bourbonhouse.com/",
@@ -61,12 +67,6 @@
       {
         "url": "https://www.bourbonhouse.com/oyster-shell-recycling/",
         "words": "…LOCATION RESERVATIONS GIFT CARDS Main content starts here, tab to start navigating OYSTER SHELL RECYCLING In partnership with the Coalition to Restore Coastal Louisiana (CRCL), Bourbon House re…"
-      }
-    ],
-    "seaworthy": [
-      {
-        "url": "https://seaworthynola.com/contact/",
-        "words": "…You know? At Seaworthy, our oyster shells don’t end up in the trash. We partner with the Coalition to Restore Coastal Louisiana (CRCL) through its Oyster Shell Recycling Program, which collects shells from participati…"
       }
     ],
     "red-fish": [
