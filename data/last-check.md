@@ -1,10 +1,10 @@
-# Daily restaurant check: 2026-12-28
+# Daily restaurant check: 2026-12-29
 
-Read each restaurant's own website (no AI). 49 restaurants: 42 sites read, 7 couldn't be read.
+Read each restaurant's own website (no AI). 49 restaurants: 41 sites read, 8 couldn't be read.
 
-**Prices:** every price and happy-hour time we show is still printed word for word at 18 places. The site now says "Verified 2026-12-28".
+**Prices:** every price and happy-hour time we show is still printed word for word at 18 places. The site now says "Verified 2026-12-29".
 
-**Hours:** opening and closing times all found on the page at 39 places.
+**Hours:** opening and closing times all found on the page at 38 places.
 
 ## Prices or happy-hour times no longer on the restaurant's page
 
@@ -14,30 +14,24 @@ Check these and update src/deals.json:
 - **Mr. Ed's Oyster Bar**: raw half dozen, raw dozen, chargrilled half dozen, chargrilled dozen
 - **New Orleans Creole Cookery**: raw half dozen, chargrilled dozen
 - **Red Fish Grill**: raw dozen
-- **Drago's**: raw dozen, chargrilled dozen
 - **Boil Seafood House**: happy hour price, happy hour times, raw half dozen, chargrilled half dozen, chargrilled dozen
 - **Superior Seafood & Oyster Bar**: happy hour price
-- **The Salted Pearl (St. Roch Market)**: happy hour price, happy hour times
 - **Monday Restaurant & Bar**: happy hour price
+- **The Salted Pearl (St. Roch Market)**: happy hour price, happy hour times
 
 ## Pages that changed since the last check
 
+- **Luke**: [page](https://www.lukeneworleans.com/)
 - **Bourbon House**: [page](https://www.bourbonhouse.com/)
 - **Desire Oyster Bar**: [page](https://www.sonesta.com/hotels/la3949-royal-sonesta-new-orleans/dining/desire-oyster-bar)
-- **Felix's Restaurant & Oyster Bar**: [page](https://felixs.com/)
-- **New Orleans Creole Cookery**: [page](https://neworleanscreolecookery.com/)
+- **Felix's Lakefront**: [page](https://felixs.com/)
 - **Red Fish Grill**: [page](https://www.redfishgrill.com/)
-- **Drago's**: [page](https://www.dragosrestaurant.com/)
-- **Royal House**: [page](https://royalhouserestaurant.com/)
-- **Pêche**: [page](https://www.pecherestaurant.com/)
+- **Drago's**: [page](https://www.dragosrestaurant.com/hilton-riverside-new-orleans-menu)
 - **Sidecar Patio & Oyster Bar**: [page](https://sidecarnola.com/)
-- **Pascal's Manale**: [page](https://www.pascalsmanale.com/)
 - **Monday Restaurant & Bar**: [page](https://mondaynola.com/)
-- **Porgy's Seafood Market**: [page](https://porgysseafood.com/)
 - **Neyow's Creole Cafe**: [page](https://www.neworleans.neyows.com/)
 - **Holywater**: [page](https://crew.fun/holywater-nola)
 - **Mosquito Supper Club**: [page](https://mosquitosupperclub.squarespace.com/)
-- **Galatoire's**: [page](https://www.galatoires.com/)
 - **Seawitch Restaurant & Oyster Bar**: [page](https://seawitch-nola.com/)
 
 ## Couldn't read (data left as it was)
@@ -46,6 +40,7 @@ Check these and update src/deals.json:
 - **Acme Oyster House**: https://www.acmeoyster.com/: page.goto: net::ERR_EMPTY_RESPONSE at https://www.acmeoyster.com/
 - **Basin Seafood & Spirits**: https://basinneworleans.com/: HTTP 404
 - **Casamento's**: https://casamentosrestaurant.com/: page.goto: net::ERR_EMPTY_RESPONSE at https://casamentosrestaurant.com/; https://casamentosrestaurant.com/menu/: page.goto: net::ERR_EMPTY_RESPONSE at https://casamentosrestaurant.com/menu/
+- **Porgy's Seafood Market**: https://porgysseafood.com/: the site showed a bot check (not bypassed)
 - **Coterie Restaurant & Oyster Bar**: https://coterienola.com/: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://coterienola.com/
 - **Poseidon Oyster & Sushi Bar**: no own website on file
 - **New Orleans Marriott lobby bar**: https://www.marriott.com/en-us/hotels/msyla-new-orleans-marriott/overview/: the site showed a bot check (not bypassed)
