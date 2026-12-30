@@ -1,8 +1,8 @@
-# Daily restaurant check: 2026-12-29
+# Daily restaurant check: 2026-12-30
 
 Read each restaurant's own website (no AI). 49 restaurants: 41 sites read, 8 couldn't be read.
 
-**Prices:** every price and happy-hour time we show is still printed word for word at 18 places. The site now says "Verified 2026-12-29".
+**Prices:** every price and happy-hour time we show is still printed word for word at 18 places. The site now says "Verified 2026-12-30".
 
 **Hours:** opening and closing times all found on the page at 38 places.
 
@@ -16,19 +16,22 @@ Check these and update src/deals.json:
 - **Red Fish Grill**: raw dozen
 - **Boil Seafood House**: happy hour price, happy hour times, raw half dozen, chargrilled half dozen, chargrilled dozen
 - **Superior Seafood & Oyster Bar**: happy hour price
-- **Monday Restaurant & Bar**: happy hour price
 - **The Salted Pearl (St. Roch Market)**: happy hour price, happy hour times
+- **Monday Restaurant & Bar**: happy hour price
 
 ## Pages that changed since the last check
 
 - **Luke**: [page](https://www.lukeneworleans.com/)
 - **Bourbon House**: [page](https://www.bourbonhouse.com/)
 - **Desire Oyster Bar**: [page](https://www.sonesta.com/hotels/la3949-royal-sonesta-new-orleans/dining/desire-oyster-bar)
+- **Felix's Restaurant & Oyster Bar**: [page](https://felixs.com/)
 - **Felix's Lakefront**: [page](https://felixs.com/)
 - **Red Fish Grill**: [page](https://www.redfishgrill.com/)
-- **Drago's**: [page](https://www.dragosrestaurant.com/hilton-riverside-new-orleans-menu)
+- **Drago's**: [page](https://www.dragosrestaurant.com/)
+- **Pêche**: [page](https://www.pecherestaurant.com/)
 - **Sidecar Patio & Oyster Bar**: [page](https://sidecarnola.com/)
 - **Monday Restaurant & Bar**: [page](https://mondaynola.com/)
+- **Restaurant R'evolution**: [page](https://revolutionnola.com/)
 - **Neyow's Creole Cafe**: [page](https://www.neworleans.neyows.com/)
 - **Holywater**: [page](https://crew.fun/holywater-nola)
 - **Mosquito Supper Club**: [page](https://mosquitosupperclub.squarespace.com/)
